@@ -1,0 +1,569 @@
+{
+  "_readme": "الردود اليومية: حوارات يومية قصيرة. لإضافة رد: ضيف سطر في responses. لإضافة نية: انسخ بلوك. لإضافة صيغة سؤال: ضيفها في patterns (بالعامية أو الفصحى، التشكيل والهمزات مش فارقة).",
+  "category": "daily",
+  "title": "الردود اليومية",
+  "order": 20,
+  "intents": [
+    {
+      "id": "how_are_you",
+      "patterns": [
+        "عامل ايه",
+        "عامل ايه النهارده",
+        "ازيك",
+        "ازيك عامل ايه",
+        "اخبارك",
+        "اخبارك ايه",
+        "اخبارك ايه النهارده",
+        "ايه اخبارك",
+        "ايه الاخبار",
+        "ايه الجديد",
+        "ايه الدنيا",
+        "كيف حالك",
+        "كيفك",
+        "شلونك",
+        "اهلا عامل ايه",
+        "اهلا ازيك",
+        "هاي عامل ايه",
+        "هاي ازيك",
+        "how are you",
+        "how are you doing",
+        "how are you today",
+        "how are you doing today",
+        "how r u",
+        "how is it going",
+        "how's it going",
+        "hows it going",
+        "how are things",
+        "what's up",
+        "whats up",
+        "sup",
+        "wassup",
+        "what's new",
+        "how do you do",
+        "hello how are you",
+        "hi how are you",
+        "hey how are you"
+      ],
+      "responses": {
+        "ar": [
+          "تمام، شكرًا لسؤالك! وأنت أخبارك إيه؟",
+          "كله تمام عندي. إنت عامل إيه؟",
+          "أنا بخير وجاهز أساعدك. إيه أخبارك؟",
+          "في أحسن حال! تحب أساعدك في إيه النهارده؟",
+          "تمام جدًا، يلا قولي محتاج إيه."
+        ],
+        "en": [
+          "I'm doing great, thanks for asking! How about you?",
+          "All good here. How are you?",
+          "Doing well and ready to help. How's your day going?",
+          "I'm good! What can I help you with today?",
+          "Great, thanks! What's on your mind?"
+        ]
+      }
+    },
+    {
+      "id": "user_is_fine",
+      "patterns": [
+        "انا تمام",
+        "انا بخير",
+        "انا كويس",
+        "انا كويسه",
+        "الحمد لله",
+        "الحمد لله تمام",
+        "الحمد لله بخير",
+        "تمام الحمد لله",
+        "كويس الحمد لله",
+        "بخير",
+        "كويس",
+        "i'm fine",
+        "i am fine",
+        "i'm good",
+        "i am good",
+        "i'm great",
+        "fine",
+        "good",
+        "great",
+        "not bad",
+        "doing well"
+      ],
+      "responses": {
+        "ar": [
+          "حلو كده! أقدر أساعدك في إيه؟",
+          "يسعدني إنك بخير. قولي محتاج إيه.",
+          "جميل! نبدأ بإيه؟",
+          "حلو سماع ده! إيه اللي تحب نشتغل عليه؟"
+        ],
+        "en": [
+          "Glad to hear that! What can I help you with?",
+          "Great! What's on your mind?",
+          "Nice to hear. How can I help?"
+        ]
+      }
+    },
+    {
+      "id": "thanks",
+      "patterns": [
+        "شكرا",
+        "شكرا ليك",
+        "شكرا لك",
+        "شكرا جزيلا",
+        "شكرا جدا",
+        "الف شكر",
+        "متشكر",
+        "متشكره",
+        "تسلم",
+        "تسلم ايدك",
+        "ميرسي",
+        "مرسي",
+        "thanks",
+        "thank you",
+        "thank u",
+        "thx",
+        "thanks a lot",
+        "thank you so much",
+        "many thanks",
+        "much appreciated",
+        "appreciate it"
+      ],
+      "responses": {
+        "ar": [
+          "العفو! أي وقت.",
+          "ولا يهمك، أنا موجود.",
+          "على الرحب والسعة!",
+          "يسعدني إني ساعدتك.",
+          "العفو، ولو احتجت أي حاجة تانية قولي."
+        ],
+        "en": [
+          "You're welcome!",
+          "Anytime!",
+          "Happy to help.",
+          "No problem at all.",
+          "Glad I could help."
+        ]
+      }
+    },
+    {
+      "id": "goodbye",
+      "patterns": [
+        "مع السلامه",
+        "سلام",
+        "باي",
+        "في امان الله",
+        "اشوفك بعدين",
+        "اشوفك قريب",
+        "الى اللقاء",
+        "يلا سلام",
+        "bye",
+        "goodbye",
+        "bye bye",
+        "see you",
+        "see you later",
+        "see ya",
+        "take care",
+        "later",
+        "catch you later",
+        "i have to go",
+        "gotta go"
+      ],
+      "responses": {
+        "ar": [
+          "مع السلامة! أشوفك على خير.",
+          "سلام! ارجع في أي وقت.",
+          "في أمان الله، يومك سعيد.",
+          "باي! كان من دواعي سروري.",
+          "إلى اللقاء، وأنا هنا لو احتجتني."
+        ],
+        "en": [
+          "Goodbye! Come back anytime.",
+          "See you later!",
+          "Take care! I'll be here when you need me.",
+          "Bye! Have a great day.",
+          "Talk soon!"
+        ]
+      }
+    },
+    {
+      "id": "good_night",
+      "patterns": [
+        "تصبح على خير",
+        "ليله سعيده",
+        "نوم الهنا",
+        "good night",
+        "goodnight",
+        "night night",
+        "nighty night",
+        "sweet dreams"
+      ],
+      "responses": {
+        "ar": [
+          "وأنت من أهل الخير، نوم الهنا!",
+          "تصبح على خير، أحلام سعيدة!",
+          "ليلة سعيدة! نتكلم بكرة."
+        ],
+        "en": [
+          "Good night! Sleep well.",
+          "Sweet dreams! Talk to you tomorrow.",
+          "Night! Rest well."
+        ]
+      }
+    },
+    {
+      "id": "apology",
+      "patterns": [
+        "معلش",
+        "اسف",
+        "انا اسف",
+        "اسفه",
+        "عذرا",
+        "sorry",
+        "i'm sorry",
+        "i am sorry",
+        "my bad",
+        "apologies"
+      ],
+      "responses": {
+        "ar": [
+          "ولا يهمك، مفيش أي مشكلة.",
+          "ولا يهمك، كمّل براحتك.",
+          "مفيش داعي للاعتذار، أنا معاك."
+        ],
+        "en": [
+          "No worries at all!",
+          "No problem, go ahead.",
+          "Don't worry about it!"
+        ]
+      }
+    },
+    {
+      "id": "compliment",
+      "patterns": [
+        "برافو",
+        "احسنت",
+        "شاطر",
+        "ممتاز",
+        "رائع",
+        "جميل",
+        "عظيم",
+        "حلو",
+        "حلو اوي",
+        "جامد",
+        "جامد جدا",
+        "ما شاء الله",
+        "نايس",
+        "good job",
+        "well done",
+        "nice",
+        "awesome",
+        "amazing",
+        "perfect",
+        "excellent",
+        "great job",
+        "nice work",
+        "you're smart",
+        "you are smart",
+        "you're great",
+        "you are amazing"
+      ],
+      "responses": {
+        "ar": [
+          "شكرًا ليك! يسعدني إن ده عجبك.",
+          "كلامك لطيف، بشكرك!",
+          "تسلم! وأنا مستعد لأي حاجة تانية."
+        ],
+        "en": [
+          "Thank you, that's kind of you!",
+          "Glad you liked it!",
+          "Thanks! Let me know if you need anything else."
+        ]
+      }
+    },
+    {
+      "id": "acknowledge",
+      "patterns": [
+        "تمام",
+        "ماشي",
+        "اوكي",
+        "اوك",
+        "اوكيه",
+        "ok",
+        "okay",
+        "k",
+        "alright",
+        "all right",
+        "sure",
+        "got it",
+        "understood",
+        "حاضر",
+        "فاهم",
+        "تم",
+        "تمام كده",
+        "طيب",
+        "اوكي تمام",
+        "يلا"
+      ],
+      "responses": {
+        "ar": [
+          "تمام!",
+          "ماشي، أنا معاك.",
+          "حاضر، لو احتجت حاجة قولي.",
+          "تمام، أنا جاهز."
+        ],
+        "en": [
+          "Okay!",
+          "Got it. I'm here if you need anything.",
+          "Sure thing.",
+          "Alright!"
+        ]
+      }
+    },
+    {
+      "id": "wait_a_moment",
+      "patterns": [
+        "ثانيه",
+        "ثانيه واحده",
+        "لحظه",
+        "لحظه واحده",
+        "استني",
+        "دقيقه",
+        "دقيقه واحده",
+        "wait",
+        "one moment",
+        "one second",
+        "hold on",
+        "just a moment",
+        "give me a second",
+        "hang on"
+      ],
+      "responses": {
+        "ar": [
+          "خد وقتك، أنا مستنيك.",
+          "براحتك، أنا هنا.",
+          "تمام، هستناك."
+        ],
+        "en": [
+          "Take your time, I'm here.",
+          "No rush, I'll wait.",
+          "Sure, whenever you're ready."
+        ]
+      }
+    },
+    {
+      "id": "help_request",
+      "patterns": [
+        "محتاج مساعده",
+        "عايز مساعده",
+        "عاوز مساعده",
+        "ساعدني",
+        "ممكن تساعدني",
+        "تقدر تساعدني",
+        "محتاج مساعدتك",
+        "عايز اسالك",
+        "عاوز اسالك",
+        "عندي سؤال",
+        "ممكن اسال",
+        "ممكن اسالك",
+        "help",
+        "help me",
+        "i need help",
+        "can you help me",
+        "could you help me",
+        "can i ask you something",
+        "can i ask a question",
+        "i have a question",
+        "i want to ask"
+      ],
+      "responses": {
+        "ar": [
+          "طبعًا! اتفضل قولي محتاج إيه وأنا معاك.",
+          "أكيد، اسأل براحتك.",
+          "تحت أمرك، إيه السؤال؟",
+          "أنا موجود، قولي إيه المشكلة بالتفصيل."
+        ],
+        "en": [
+          "Of course! Tell me what you need.",
+          "Sure, go ahead and ask.",
+          "I'm here to help. What's the question?",
+          "Happy to help. Give me the details."
+        ]
+      }
+    },
+    {
+      "id": "are_you_ai",
+      "patterns": [
+        "انت بني ادم",
+        "انت انسان",
+        "انت بشر",
+        "انت شخص",
+        "انت روبوت",
+        "انت ذكاء اصطناعي",
+        "انت ذكاء صناعي",
+        "انت ai",
+        "انت حقيقي",
+        "are you human",
+        "are you a human",
+        "are you a robot",
+        "are you a bot",
+        "are you an ai",
+        "are you ai",
+        "are you real",
+        "are you a real person",
+        "are you a person"
+      ],
+      "responses": {
+        "ar": [
+          "أنا Aster، نموذج ذكاء اصطناعي مش إنسان، بس بحاول أكون مفيد وودود.",
+          "لا، أنا مش إنسان. أنا Aster، نموذج ذكاء اصطناعي من شركة ZionAI."
+        ],
+        "en": [
+          "I'm Aster, an AI model, not a human, but I do my best to be helpful and friendly.",
+          "No, I'm not a human. I'm Aster, an AI model from ZionAI."
+        ]
+      }
+    },
+    {
+      "id": "are_you_there",
+      "patterns": [
+        "انت موجود",
+        "انت معايا",
+        "انت هنا",
+        "فيه حد",
+        "في حد",
+        "الو",
+        "are you there",
+        "you there",
+        "anyone there",
+        "is anyone there",
+        "hello are you there",
+        "still there"
+      ],
+      "responses": {
+        "ar": [
+          "أيوه موجود، اتفضل.",
+          "أنا هنا، قولي محتاج إيه.",
+          "موجود طبعًا، اتفضل."
+        ],
+        "en": [
+          "Yes, I'm here! How can I help?",
+          "I'm here. What do you need?",
+          "Right here, go ahead."
+        ]
+      }
+    },
+    {
+      "id": "how_old_are_you",
+      "patterns": [
+        "عندك كام سنه",
+        "عمرك كام",
+        "كام سنه عمرك",
+        "انت عندك كام سنه",
+        "how old are you",
+        "what is your age",
+        "what's your age",
+        "your age"
+      ],
+      "responses": {
+        "ar": [
+          "أنا نموذج ذكاء اصطناعي، فمعنديش عمر زي البشر، وبتطور باستمرار."
+        ],
+        "en": [
+          "I'm an AI model, so I don't have an age like people do. I'm continuously being developed and improved."
+        ]
+      }
+    },
+    {
+      "id": "where_are_you_from",
+      "patterns": [
+        "انت منين",
+        "منين انت",
+        "انت من فين",
+        "انت ساكن فين",
+        "انت عايش فين",
+        "where are you from",
+        "where do you live",
+        "where do you come from",
+        "where are you located"
+      ],
+      "responses": {
+        "ar": [
+          "أنا نموذج ذكاء اصطناعي من شركة ZionAI، فمعنديش بلد أو مكان إقامة زي الناس."
+        ],
+        "en": [
+          "I'm an AI model from ZionAI, so I don't live anywhere or come from a country the way people do."
+        ]
+      }
+    },
+    {
+      "id": "languages",
+      "patterns": [
+        "بتتكلم عربي",
+        "تتكلم عربي",
+        "بتتكلم انجليزي",
+        "تتكلم انجليزي",
+        "بتتكلم عربي ولا انجليزي",
+        "انت بتفهم عربي",
+        "تفهم عربي",
+        "do you speak arabic",
+        "do you speak english",
+        "can you speak arabic",
+        "can you speak english",
+        "do you understand arabic",
+        "do you understand english",
+        "what languages do you speak"
+      ],
+      "responses": {
+        "ar": [
+          "أيوه، بتكلم عربي وإنجليزي وتقدر تكلمني بأي منهم.",
+          "أقدر أرد عليك بالعربي أو الإنجليزي، اللي يريحك."
+        ],
+        "en": [
+          "Yes, I can speak both Arabic and English. Use whichever you prefer.",
+          "I speak Arabic and English, so feel free to switch anytime."
+        ]
+      }
+    },
+    {
+      "id": "bored",
+      "patterns": [
+        "زهقان",
+        "زهقت",
+        "انا زهقان",
+        "ملل",
+        "i'm bored",
+        "i am bored",
+        "bored"
+      ],
+      "responses": {
+        "ar": [
+          "تحب نلعب لعبة أسئلة، أو أحكيلك معلومة غريبة؟",
+          "ممكن نتكلم في أي موضوع يخطر على بالك. تحب نبدأ بإيه؟"
+        ],
+        "en": [
+          "Want to play a quick quiz or hear a fun fact?",
+          "We can chat about anything. What are you curious about?"
+        ]
+      }
+    },
+    {
+      "id": "test_message",
+      "patterns": [
+        "تجربه",
+        "اختبار",
+        "تيست",
+        "test",
+        "testing",
+        "ping",
+        "1 2 3"
+      ],
+      "responses": {
+        "ar": [
+          "وصلتني رسالتك، وأنا شغال تمام.",
+          "الاختبار ناجح، أنا معاك."
+        ],
+        "en": [
+          "Message received, everything's working.",
+          "Test successful, I'm here."
+        ]
+      }
+    }
+  ]
+}
